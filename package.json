@@ -1,0 +1,40 @@
+{
+  "name": "outlook-mcp",
+  "version": "0.1.0",
+  "description": "Outlook (Microsoft 365) MCP server — mail & calendar over Microsoft Graph with device-code login. No client secret required, multi-tenant.",
+  "type": "module",
+  "bin": {
+    "outlook-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "config.json"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "tsc",
+    "login": "node dist/login.js",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "outlook",
+    "microsoft-365",
+    "microsoft-graph",
+    "claude"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@azure/msal-node": "^2.16.2",
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.6.3"
+  }
+}

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+.env
+.DS_Store
+
+# MSAL token cache lives in the user's home (~/.outlook-mcp), never in the repo,
+# but ignore it here too just in case anyone points the cache at the repo.
+.outlook-mcp/
+msal-cache.json
